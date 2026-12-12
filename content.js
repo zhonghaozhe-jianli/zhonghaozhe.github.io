@@ -8,7 +8,7 @@ const portfolio = {
   status: "持续学习中",
   location: "中国 · 四川",
   email: "zhz8227772@qq.com",
-  github: "https://zhonghaozhe.gethub.io",
+  github: "https://github.com/zhonghaozhe-jianli/zhonghaozhe.github.io",
   csdn: "https://blog.csdn.net/2601_97678322?spm=1000.2115.3001.5343",
   gitee: "https://gitee.com/zhonghaozhe/zhonghaozhedezuopin",
   resumeUrl: "",
